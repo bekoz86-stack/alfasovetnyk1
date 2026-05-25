@@ -1,0 +1,349 @@
+.pageHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
+.pageHeaderMain {
+  flex: 1;
+  min-width: 0;
+}
+
+.pageTitle {
+  margin: 0 0 var(--space-2);
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.pageLead {
+  margin: 0;
+  color: var(--color-text-secondary);
+  max-width: 72ch;
+}
+
+.pageActions {
+  flex-shrink: 0;
+}
+
+.sectionTitle {
+  margin: var(--space-5) 0 var(--space-3);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.sectionLead {
+  margin: 0 0 var(--space-4);
+  color: var(--color-text-secondary);
+  font-size: 14px;
+}
+
+.tileGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-4);
+  align-items: stretch;
+}
+
+@media (max-width: 1200px) {
+  .tileGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .tileGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.tile {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+  text-align: left;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.tile:hover {
+  border-color: rgba(11, 31, 53, 0.18);
+  box-shadow: 0 2px 8px rgba(11, 31, 53, 0.08);
+}
+
+.tilePrimary {
+  background: var(--tile-primary-bg);
+  border-color: var(--tile-primary-border);
+}
+
+.tileMuted {
+  background: var(--tile-muted-bg);
+  border-color: var(--tile-muted-border);
+  opacity: 0.95;
+}
+
+.tileMuted .tileIcon {
+  background: var(--tile-muted-icon-bg);
+  color: var(--color-text-secondary);
+}
+
+.tileAccent {
+  border-color: var(--color-brand);
+  background: linear-gradient(135deg, #fff 0%, #fff8f7 100%);
+}
+
+.tileIcon {
+  width: var(--tile-icon-size);
+  height: var(--tile-icon-size);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(239, 49, 36, 0.1);
+  color: var(--color-brand);
+  flex-shrink: 0;
+}
+
+.tileIcon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.tileTitle {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.tileBody {
+  margin: 0;
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  flex: 1;
+}
+
+.tileRationale {
+  margin-top: var(--space-1);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  background: #f6f8fa;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.tileRationaleRow {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.tileRationaleLabel {
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-text-secondary);
+}
+
+.tileRationaleText {
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--color-text);
+}
+
+.tileFooter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  align-items: center;
+  margin-top: auto;
+}
+
+.tileApplyBtn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: var(--color-brand);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.tileApplyBtn:hover {
+  background: var(--color-brand-hover);
+}
+
+.tileMuted .tileApplyBtn {
+  background: #5c6a7a;
+}
+
+.tileMuted .tileApplyBtn:hover {
+  background: #0b1f35;
+}
+
+.tilePill {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  background: rgba(11, 31, 53, 0.06);
+  color: var(--color-text-secondary);
+}
+
+.tilePrimary .tilePill {
+  background: rgba(239, 49, 36, 0.12);
+  color: var(--color-brand);
+}
+
+.tileBtn {
+  cursor: pointer;
+  width: 100%;
+}
+
+.tileLink {
+  text-decoration: none;
+  color: inherit;
+}
+
+.noticeBanner {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  margin-bottom: var(--space-4);
+  border-radius: var(--radius-md);
+  background: #eef4fc;
+  border: 1px solid #c5d9f0;
+  color: var(--color-text);
+  font-size: 14px;
+}
+
+.noticeIcon {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  color: #2a6ebb;
+}
+
+.uploadTile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  padding: var(--space-5);
+  border: 2px dashed var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  cursor: pointer;
+  text-align: center;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.uploadTile:hover {
+  border-color: var(--color-brand);
+  background: #fffaf9;
+}
+
+.uploadTileCompact {
+  flex-direction: row;
+  padding: var(--space-2) var(--space-3);
+  border-width: 1px;
+  font-size: 13px;
+}
+
+.uploadHidden {
+  position: absolute;
+  width: 0;
+  height: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.uploadIcon {
+  color: var(--color-brand);
+}
+
+.termWrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.termBtn {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text-secondary);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.termBtn:hover {
+  border-color: var(--color-brand);
+  color: var(--color-brand);
+}
+
+.termPopover {
+  position: absolute;
+  z-index: 50;
+  top: calc(100% + 6px);
+  left: 0;
+  min-width: 240px;
+  max-width: 320px;
+  padding: var(--space-3);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: 0 8px 24px rgba(11, 31, 53, 0.12);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.termPopoverTitle {
+  margin: 0 0 var(--space-2);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.termPopover p {
+  margin: 0;
+  color: var(--color-text-secondary);
+}
+
+.heroBand {
+  padding: var(--space-5);
+  margin-bottom: var(--space-5);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, #0b1f35 0%, #1a3a5c 55%, #ef3124 120%);
+  color: #fff;
+}
+
+.heroBand h1 {
+  margin: 0 0 var(--space-2);
+  font-size: 28px;
+}
+
+.heroBand p {
+  margin: 0;
+  opacity: 0.88;
+  max-width: 60ch;
+}

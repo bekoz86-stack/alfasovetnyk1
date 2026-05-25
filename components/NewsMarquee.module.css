@@ -1,0 +1,60 @@
+.wrap {
+  margin-bottom: var(--space-2);
+  width: calc(100% + 2 * var(--space-5));
+  max-width: none;
+  margin-left: calc(-1 * var(--space-5));
+  margin-right: calc(-1 * var(--space-5));
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background: linear-gradient(90deg, #0b1f35 0%, #152a45 50%, #0b1f35 100%);
+  color: rgba(255, 255, 255, 0.92);
+  overflow: hidden;
+}
+
+.viewport {
+  height: 42px;
+  overflow: hidden;
+  padding: 0 12px;
+  box-sizing: border-box;
+}
+
+.track {
+  transition: transform 0.45s cubic-bezier(0.33, 1, 0.68, 1);
+  will-change: transform;
+}
+
+.slide {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 0;
+  padding: 0 2px;
+  box-sizing: border-box;
+}
+
+.fun {
+  color: #ffe082;
+}
+
+.src {
+  flex-shrink: 0;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #ef3124;
+}
+
+.fun .src {
+  color: #b2ff59;
+}
+
+.line {
+  flex: 1;
+  min-width: 0;
+  font-size: 13px;
+  line-height: 1.35;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

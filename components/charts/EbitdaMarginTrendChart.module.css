@@ -1,0 +1,36 @@
+.svg {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  display: block;
+}
+
+.line {
+  transition: d 0.2s ease;
+}
+
+.point circle {
+  transition: cx 0.2s ease, cy 0.2s ease;
+}
+
+.pointLabel {
+  font-size: 9px;
+  font-family: var(--font-mono);
+  fill: var(--color-text);
+  font-weight: 600;
+}
+
+.benchLabel {
+  font-size: 8px;
+  fill: var(--color-text-secondary);
+  font-family: var(--font-mono);
+}
+
+.labels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+  font-size: 11px;
+  color: var(--color-text-secondary);
+}

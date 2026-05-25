@@ -1,0 +1,167 @@
+.plotRow {
+  display: flex;
+  align-items: stretch;
+  gap: 0;
+}
+
+.chart {
+  flex: 1;
+  padding: var(--space-2) 0;
+  min-width: 0;
+}
+
+.scrollX {
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+.inner {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  position: relative;
+}
+
+.zeroLine {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: #c5cdd8;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+  position: relative;
+}
+
+.colInner {
+  position: relative;
+  width: 100%;
+}
+
+.scrollX .col {
+  flex: 0 0 auto;
+  min-width: 28px;
+}
+
+.colNeg::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #b82119;
+}
+
+.netVal {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 8px;
+  font-family: var(--font-mono);
+  color: #2e7d32;
+  font-weight: 600;
+  white-space: nowrap;
+  z-index: 2;
+}
+
+.netValNeg {
+  color: #b82119;
+}
+
+.netBar {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 55%;
+  max-width: 22px;
+  min-height: 0;
+  z-index: 2;
+}
+
+.netPos {
+  background: #2e7d32;
+  border-radius: 3px 3px 0 0;
+}
+
+.netNeg {
+  background: #b82119;
+  border-radius: 0 0 3px 3px;
+}
+
+.flowMarks {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 2px;
+  align-items: flex-end;
+  pointer-events: none;
+  opacity: 0.45;
+  z-index: 0;
+}
+
+.markIn,
+.markOut {
+  width: 3px;
+  border-radius: 1px 1px 0 0;
+  display: block;
+}
+
+.markIn {
+  background: #66bb6a;
+}
+
+.markOut {
+  background: #ab47bc;
+}
+
+.lab {
+  font-size: 9px;
+  color: var(--color-text-secondary);
+  margin-top: 4px;
+}
+
+.labDense {
+  font-size: 7px;
+  color: var(--color-text-secondary);
+  margin-top: 4px;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  max-height: 36px;
+  line-height: 1;
+}
+
+.legPos {
+  background: #2e7d32;
+  width: 10px;
+  height: 8px;
+  border-radius: 2px;
+  display: inline-block;
+}
+
+.legIn {
+  background: #66bb6a;
+  width: 10px;
+  height: 8px;
+  border-radius: 2px;
+  display: inline-block;
+}
+
+.legOut {
+  background: #ab47bc;
+  width: 10px;
+  height: 8px;
+  border-radius: 2px;
+  display: inline-block;
+}

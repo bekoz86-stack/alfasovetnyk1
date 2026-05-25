@@ -1,0 +1,88 @@
+.twoCol {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
+@media (max-width: 960px) {
+  .twoCol {
+    grid-template-columns: 1fr;
+  }
+}
+
+.col {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+  box-shadow: var(--shadow-card);
+}
+
+.h2 {
+  margin: 0 0 var(--space-3);
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--color-text-secondary);
+}
+
+.list {
+  margin: 0;
+  padding-left: var(--space-4);
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--color-text);
+}
+
+.list li {
+  margin-bottom: var(--space-2);
+}
+
+.list li:last-child {
+  margin-bottom: 0;
+}
+
+.note {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  margin: 0 0 var(--space-4);
+}
+
+.sectionTitle {
+  margin: var(--space-5) 0 var(--space-2);
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.sectionLead {
+  margin: 0 0 var(--space-3);
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+  max-width: 90ch;
+}
+
+.chartsGrid {
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.more {
+  margin-top: var(--space-5);
+}
+
+.comboRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
+@media (max-width: 960px) {
+  .comboRow {
+    grid-template-columns: 1fr;
+  }
+}

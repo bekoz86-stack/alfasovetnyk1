@@ -1,0 +1,63 @@
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(80px, 2fr) 72px;
+  gap: 8px;
+  align-items: center;
+  font-size: 11px;
+  padding: 4px 6px;
+  border-radius: var(--radius-sm);
+}
+
+.name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--color-text);
+}
+
+.track {
+  height: 8px;
+  border-radius: 999px;
+  background: var(--color-page-bg);
+  border: 1px solid var(--color-border);
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #ef3124, #ff8a70);
+  min-width: 4px;
+}
+
+.num {
+  text-align: right;
+  font-size: 11px;
+}
+
+.rowSelected {
+  background: rgba(239, 49, 36, 0.06);
+  border-radius: var(--radius-sm);
+  outline: 1px solid rgba(239, 49, 36, 0.25);
+}
+
+@media (max-width: 700px) {
+  .row {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .name {
+    white-space: normal;
+  }
+
+  .num {
+    text-align: left;
+  }
+}

@@ -1,0 +1,245 @@
+.clubHero {
+  margin-bottom: var(--space-5);
+  padding: var(--space-5);
+  border-radius: var(--radius-lg);
+  border: 2px solid var(--color-brand);
+  background: linear-gradient(135deg, #fff 0%, #fff5f4 48%, #ffe8e6 100%);
+  box-shadow: 0 8px 28px rgba(239, 49, 36, 0.12);
+}
+
+.clubLead {
+  margin: 0 0 var(--space-2);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-brand);
+}
+
+.clubTitle {
+  margin: 0 0 var(--space-3);
+  font-size: 26px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--color-text);
+  letter-spacing: -0.02em;
+}
+
+.clubBody {
+  margin: 0 0 var(--space-4);
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--color-text);
+  max-width: 72ch;
+}
+
+.clubStats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-5);
+  font-size: 14px;
+  font-weight: 600;
+  color: #0b1f35;
+}
+
+.clubStats span {
+  font-weight: 400;
+  color: var(--color-text-secondary);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+  margin-bottom: var(--space-5);
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.panel {
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+
+.panelHead {
+  padding: var(--space-3) var(--space-4);
+  background: linear-gradient(90deg, #f6f8fa 0%, #fff 100%);
+  border-bottom: 1px solid var(--color-border);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #0b1f35;
+}
+
+.panelBody {
+  padding: var(--space-4);
+}
+
+.search {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: var(--space-3);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+  font: inherit;
+  font-size: 14px;
+  background: #fff;
+}
+
+.search:focus {
+  outline: none;
+  border-color: var(--color-brand);
+  box-shadow: 0 0 0 2px rgba(239, 49, 36, 0.15);
+}
+
+.entityList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  max-height: 320px;
+  overflow-y: auto;
+}
+
+.entityBtn {
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: var(--space-3) 0;
+  border: none;
+  border-bottom: 1px solid var(--color-border);
+  background: transparent;
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.entityBtn:hover {
+  background: var(--color-page-bg);
+}
+
+.entityBtnActive {
+  background: #fff8f7;
+  box-shadow: inset 3px 0 0 var(--color-brand);
+}
+
+.entityName {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.entityMeta {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  line-height: 1.4;
+}
+
+.detailTitle {
+  margin: 0 0 var(--space-2);
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.25;
+  color: var(--color-text);
+}
+
+.detailMeta {
+  margin: 0 0 var(--space-4);
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+}
+
+.trustBadge {
+  display: inline-block;
+  margin-bottom: var(--space-3);
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  background: #e8f5e9;
+  color: #1b5e20;
+}
+
+.trustBadgeMid {
+  background: #fff8e1;
+  color: #e65100;
+}
+
+.trustBadgeLow {
+  background: #ffebee;
+  color: #b71c1c;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: var(--space-3);
+}
+
+.field label {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-text-secondary);
+}
+
+.select,
+.textarea {
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+  font: inherit;
+  font-size: 14px;
+}
+
+.textarea {
+  resize: vertical;
+  min-height: 100px;
+  line-height: 1.45;
+}
+
+.submitBtn {
+  margin-top: var(--space-2);
+  padding: 12px 20px;
+  border: none;
+  border-radius: var(--radius-md);
+  background: var(--color-brand);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(239, 49, 36, 0.35);
+  transition:
+    background 0.15s ease,
+    transform 0.15s ease;
+}
+
+.submitBtn:hover {
+  background: var(--color-brand-hover);
+  transform: translateY(-1px);
+}
+
+.empty {
+  margin: 0;
+  font-size: 14px;
+  color: var(--color-text-secondary);
+}
+
+.toast {
+  margin-top: var(--space-3);
+  font-size: 13px;
+  color: var(--color-text-secondary);
+}

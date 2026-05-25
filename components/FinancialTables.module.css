@@ -1,0 +1,84 @@
+.wrap {
+  margin-top: var(--space-4);
+}
+
+.title {
+  margin: 0 0 var(--space-2);
+  font-size: 16px;
+}
+
+.sub {
+  margin: 0 0 var(--space-3);
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  line-height: 1.45;
+}
+
+.scroll {
+  overflow: auto;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  max-height: 420px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+  min-width: 520px;
+}
+
+.table th,
+.table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--color-border);
+  text-align: right;
+  white-space: nowrap;
+}
+
+.table th:first-child,
+.table td:first-child {
+  text-align: left;
+}
+
+.table thead th {
+  position: sticky;
+  top: 0;
+  background: var(--color-page-bg);
+  z-index: 1;
+  font-weight: 600;
+}
+
+.sticky {
+  position: sticky;
+  left: 0;
+  background: var(--color-surface);
+  z-index: 2;
+  box-shadow: 1px 0 0 var(--color-border);
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+  font-family: var(--font-mono);
+}
+
+.metaRow td {
+  background: #fafbfc;
+  font-size: 11px;
+  color: var(--color-text-secondary);
+}
+
+.cname {
+  font-weight: 600;
+  font-size: 12px;
+  white-space: normal;
+  max-width: 220px;
+}
+
+.crole {
+  font-size: 11px;
+  color: var(--color-text-secondary);
+  white-space: normal;
+  max-width: 220px;
+  margin-top: 2px;
+}
